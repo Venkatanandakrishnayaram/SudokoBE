@@ -1,0 +1,106 @@
+[
+    {
+        "userid": 1,
+        "firstname": "John",
+        "lastname": "Doe",
+        "email": "john.doe@example.com",
+        "password": "password123",
+        "username": "johndoe"
+    },
+    {
+        "userid": 2,
+        "firstname": "Jane",
+        "lastname": "Smith",
+        "email": "jane.smith@example.com",
+        "password": "password456",
+        "username": "janesmith"
+    },
+    {
+        "userid": 3,
+        "firstname": "Alex",
+        "lastname": "Johnson",
+        "email": "alex.johnson@example.com",
+        "password": "password789",
+        "username": "alexjohnson"
+    },
+    {
+        "userid": 9086,
+        "firstname": "Kapil",
+        "lastname": "Sri Sai",
+        "email": "kapil@gmail.com",
+        "username": "Kapil9849",
+        "password": "kapil123"
+    },
+    {
+        "userid": 3683,
+        "firstname": "Kapil",
+        "lastname": "Sri Sai",
+        "email": "kapil1@gmail.com",
+        "username": "Kapil98493",
+        "password": "asdsad"
+    },
+    {
+        "userid": 4207,
+        "firstname": "pushadapu",
+        "lastname": "kapil",
+        "email": "kapilsrisaip@gmail.com",
+        "username": "asdasda",
+        "password": "adas"
+    },
+    {
+        "userid": 4228,
+        "firstname": "pushadapu",
+        "lastname": "kapil",
+        "email": "kapilsrisaip1@gmail.com",
+        "username": "asdada",
+        "password": "adsad"
+    },
+    {
+        "userid": 9640,
+        "firstname": "pushadapu",
+        "lastname": "kapil",
+        "email": "asdasd@gmail.com",
+        "username": "kjlk",
+        "password": "ad"
+    },
+    {
+        "userid": 1197,
+        "firstname": "Kapil",
+        "lastname": "Pushadapu",
+        "email": "pushadapukapil@gmail.com",
+        "username": "kapil",
+        "password": "kapil"
+    },
+    {
+        "userid": 9747,
+        "firstname": "Neeraj",
+        "lastname": "Kumar",
+        "email": "neeraj@gmail.com",
+        "username": "Neeraj",
+        "password": "neeraj"
+    },
+    {
+        "userid": 2622,
+        "firstname": "pushadapu",
+        "lastname": "kapil",
+        "email": "kapilsrisaip89798@gmail.com",
+        "username": "Kapil98497",
+        "password": "kjhkh"
+    },
+    {
+        "userid": 3557,
+        "firstname": "Pawan",
+        "lastname": "Kalyan",
+        "email": "pawan@gmail.com",
+        "username": "pawan",
+        "password": "pawan"
+    },
+    {
+        "userid": 9771,
+        "firstname": "Pawan",
+        "lastname": "Kalyan",
+        "email": "pawan1@gmail.com",
+        "username": "pawan1",
+        "password": "pawan"
+    }
+]

@@ -1,0 +1,152 @@
+[
+    {
+        "game_id": 3884,
+        "user_id": 1,
+        "timestamp": "2024-12-10T18:38:44.745139",
+        "difficulty": "easy",
+        "score": 100,
+        "errors": 0,
+        "status": "Revealed",
+        "moves": 0
+    },
+    {
+        "game_id": 5068,
+        "user_id": 1,
+        "timestamp": "2024-12-10T18:38:58.640383",
+        "difficulty": "easy",
+        "score": 100,
+        "errors": 0,
+        "status": "Abandoned",
+        "moves": 1
+    },
+    {
+        "game_id": 2210,
+        "user_id": 1,
+        "timestamp": "2024-12-10T18:39:27.073490",
+        "difficulty": "easy",
+        "score": 95,
+        "errors": 1,
+        "status": "Abandoned",
+        "moves": 2
+    },
+    {
+        "game_id": 1095,
+        "user_id": 1,
+        "timestamp": "2024-12-10T23:25:32.825697",
+        "difficulty": "easy",
+        "score": 85,
+        "errors": 3,
+        "status": "Completed",
+        "moves": 6
+    },
+    {
+        "game_id": 8118,
+        "user_id": 9086,
+        "timestamp": "2024-12-11T21:06:15.849101",
+        "difficulty": "easy",
+        "score": 95,
+        "errors": 1,
+        "status": "Completed",
+        "moves": 6,
+        "time": "0:31"
+    },
+    {
+        "game_id": 2251,
+        "user_id": 9086,
+        "timestamp": "2024-12-12T19:12:32.468578",
+        "difficulty": "easy",
+        "score": 70,
+        "errors": 6,
+        "status": "Error Moves Exceeded",
+        "moves": 0,
+        "time": "0:21"
+    },
+    {
+        "game_id": 2291,
+        "user_id": 9086,
+        "timestamp": "2024-12-12T19:12:57.518181",
+        "difficulty": "easy",
+        "score": 100,
+        "errors": 0,
+        "status": "Revealed",
+        "moves": 0,
+        "time": "0:25"
+    },
+    {
+        "game_id": 5397,
+        "user_id": 9086,
+        "timestamp": "2024-12-12T19:13:12.417205",
+        "difficulty": "hard",
+        "score": 100,
+        "errors": 0,
+        "status": "Revealed",
+        "moves": 0,
+        "time": "0:8"
+    },
+    {
+        "game_id": 5881,
+        "user_id": 3557,
+        "timestamp": "2024-12-12T19:32:09.499671",
+        "difficulty": "easy",
+        "score": 100,
+        "errors": 0,
+        "status": "Revealed",
+        "moves": 0,
+        "time": "0:25"
+    },
+    {
+        "game_id": 2252,
+        "user_id": 3557,
+        "timestamp": "2024-12-12T19:32:52.403256",
+        "difficulty": "easy",
+        "score": 100,
+        "errors": 0,
+        "status": "Completed",
+        "moves": 6,
+        "time": "0:42"
+    },
+    {
+        "game_id": 4165,
+        "user_id": 1197,
+        "timestamp": "2025-11-06T17:11:33.430973",
+        "difficulty": "easy",
+        "score": 85,
+        "errors": 3,
+        "status": "Completed",
+        "moves": 6,
+        "time": "0:57"
+    },
+    {
+        "game_id": 8832,
+        "user_id": 9086,
+        "timestamp": "2025-11-22T22:40:42.662789",
+        "difficulty": "hard",
+        "score": 100,
+        "errors": 0,
+        "status": "Revealed",
+        "moves": 0,
+        "time": "0:20"
+    },
+    {
+        "game_id": 3740,
+        "user_id": 9086,
+        "timestamp": "2025-11-22T22:48:23.391460",
+        "difficulty": "medium",
+        "score": 70,
+        "errors": 6,
+        "status": "Error Moves Exceeded",
+        "moves": 0,
+        "time": "0:50"
+    },
+    {
+        "game_id": 7193,
+        "user_id": 9086,
+        "timestamp": "2025-11-22T22:48:52.414788",
+        "difficulty": "hard",
+        "score": 85,
+        "errors": 3,
+        "status": "Revealed",
+        "moves": 1,
+        "time": "0:28"
+    }
+]
