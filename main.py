@@ -227,5 +227,5 @@ async def register_user(registerModel: RegisterModel):
 
     return {"status": True, "message": "User registered successfully", "user_id": new_user_id}
 
-if __name__ == "__main__": 
-    uvicorn.run(app, host="0.0.0.0", port=80000)
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8000)
